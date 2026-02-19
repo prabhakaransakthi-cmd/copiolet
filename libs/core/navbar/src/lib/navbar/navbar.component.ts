@@ -14,4 +14,8 @@ export class NavbarComponent implements OnInit {
   ngOnInit(): void {
   }
 
+  hello() {
+    console.log("hello");
+  }
+
 }
